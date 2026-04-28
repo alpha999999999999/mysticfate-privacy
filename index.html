@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính Sách Bảo Mật — MysticFate</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #0D0B1E;
+    color: #E8E8E8;
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 {
+    color: #E2C88A;
+    font-size: 32px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+  }
+  h2 {
+    color: #E2C88A;
+    font-size: 20px;
+    margin-top: 32px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #3D2D6B;
+    padding-bottom: 8px;
+  }
+  h3 {
+    color: #BB8FCE;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+  p, li {
+    color: #D0D0D0;
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+  ul { padding-left: 24px; margin-bottom: 12px; }
+  a { color: #E2C88A; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .meta { color: #888; font-size: 13px; margin-bottom: 24px; }
+  .footer {
+    margin-top: 48px; padding-top: 24px;
+    border-top: 1px solid #3D2D6B;
+    color: #888; font-size: 13px; text-align: center;
+    font-style: italic;
+  }
+  strong { color: #E2C88A; }
+  code {
+    background: #1A1533; color: #BB8FCE;
+    padding: 2px 6px; border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>🔮 Chính Sách Bảo Mật — MysticFate</h1>
+<p class="meta">Cập nhật lần cuối: 19/04/2026 &nbsp;•&nbsp; Có hiệu lực: 19/04/2026</p>
+
+<p>Chào mừng bạn đến với <strong>MysticFate</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn. Tài liệu này giải thích dữ liệu chúng tôi thu thập, cách sử dụng, và quyền của bạn theo pháp luật Việt Nam (Nghị định 13/2023 về Bảo vệ Dữ liệu Cá nhân — PDPD).</p>
+
+<h2>1. Dữ liệu chúng tôi thu thập</h2>
+
+<h3>1.1 Dữ liệu bạn nhập (lưu trên thiết bị của bạn)</h3>
+<ul>
+  <li>Họ và tên</li>
+  <li>Ngày sinh, giờ sinh, nơi sinh</li>
+  <li>Giới tính</li>
+  <li>Thông tin của người yêu/bạn bè khi dùng tính năng Hợp Tuổi</li>
+</ul>
+<p><strong>Những dữ liệu này KHÔNG rời khỏi thiết bị của bạn</strong> — không gửi về server, không đồng bộ cloud, không chia sẻ cho bên thứ ba.</p>
+
+<h3>1.2 Dữ liệu tự động thu thập</h3>
+<ul>
+  <li><strong>Thông tin thiết bị</strong>: model, OS version, ngôn ngữ, quốc gia (phục vụ hiển thị quảng cáo + analytics ẩn danh)</li>
+  <li><strong>Identifier quảng cáo</strong> (GAID trên Android / IDFA trên iOS, nếu bạn cho phép trong iOS 14+ App Tracking Transparency)</li>
+  <li><strong>Sử dụng app</strong>: số phiên, màn hình đã xem, số lần rút bài (anonymous analytics)</li>
+  <li><strong>Crash logs</strong>: stack trace khi app bị crash (không chứa dữ liệu cá nhân)</li>
+</ul>
+
+<h3>1.3 Dữ liệu giao dịch</h3>
+<ul>
+  <li>Purchase token từ Google Play / App Store để xác thực IAP</li>
+  <li>KHÔNG bao gồm số thẻ tín dụng (Google/Apple xử lý trực tiếp)</li>
+</ul>
+
+<h2>2. Bên thứ ba (Third-party SDKs)</h2>
+
+<h3>2.1 Google AdMob (quảng cáo)</h3>
+<p>MysticFate hiển thị quảng cáo thông qua Google AdMob SDK. AdMob thu thập:</p>
+<ul>
+  <li>Identifier quảng cáo (GAID/IDFA)</li>
+  <li>Địa chỉ IP (viết tắt)</li>
+  <li>Thông tin thiết bị</li>
+  <li>Lịch sử xem/click quảng cáo</li>
+</ul>
+<p>Sử dụng Google UMP SDK để xin sự đồng ý của bạn theo GDPR (nếu ở EU).</p>
+<p>Chính sách của Google: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></p>
+
+<h3>2.2 AppLovin MAX (ad mediation — backup)</h3>
+<p>Được sử dụng làm mediation layer cho Google AdMob. Thu thập tương tự AdMob.</p>
+<p>Chính sách: <a href="https://www.applovin.com/privacy" target="_blank">applovin.com/privacy</a></p>
+
+<h3>2.3 Google Play Billing / Apple In-App Purchase</h3>
+<p>Xử lý các giao dịch mua hàng trong ứng dụng (Remove Ads, Premium subscription, Crystal packs).</p>
+<ul>
+  <li>Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+  <li>Apple: <a href="https://www.apple.com/legal/privacy" target="_blank">apple.com/legal/privacy</a></li>
+</ul>
+
+<h3>2.4 Anthropic Claude API (AI luận giải — optional)</h3>
+<p>Khi bạn yêu cầu "Luận giải AI" (tính năng Premium), chúng tôi gửi ẩn danh ngày sinh và kết quả bói đến Claude API để tạo văn bản luận giải. <strong>KHÔNG gửi tên thật hoặc thông tin nhận dạng cá nhân</strong>. Dữ liệu được xử lý tại Singapore (khu vực APAC).</p>
+<p>Chính sách Anthropic: <a href="https://www.anthropic.com/legal/privacy" target="_blank">anthropic.com/legal/privacy</a></p>
+
+<h3>2.5 Flutter Local Notifications</h3>
+<p>SDK thông báo đẩy cục bộ — không gửi dữ liệu ra ngoài thiết bị.</p>
+
+<h2>3. Dữ liệu KHÔNG thu thập</h2>
+<ul>
+  <li>Không truy cập danh bạ</li>
+  <li>Không truy cập ảnh/video/file (trừ khi bạn chọn chia sẻ lá bài / lá số)</li>
+  <li>Không truy cập vị trí chính xác GPS</li>
+  <li>Không truy cập microphone hay camera</li>
+  <li>Không bán dữ liệu cho bên thứ ba</li>
+  <li>Không gửi ngày sinh / tên / thông tin cá nhân đến server của chúng tôi</li>
+</ul>
+
+<h2>4. Chuyển dữ liệu xuyên biên giới</h2>
+<p>Do MysticFate sử dụng các SDK quốc tế (Google, Apple, Anthropic), một số dữ liệu ẩn danh sẽ được xử lý ở server tại Hoa Kỳ, Ireland, Singapore. Các bên thứ ba này tuân thủ các chuẩn bảo mật GDPR, CCPA và PDPD Việt Nam.</p>
+
+<h2>5. Quyền của bạn (theo PDPD Việt Nam + GDPR)</h2>
+<ul>
+  <li><strong>Xem/xóa dữ liệu</strong>: xóa app khỏi thiết bị → tất cả dữ liệu local mất theo</li>
+  <li><strong>Yêu cầu xóa tài khoản</strong>: email <a href="mailto:privacy@mysticfate.vn">privacy@mysticfate.vn</a> — trong 30 ngày</li>
+  <li><strong>Rút lại sự đồng ý quảng cáo cá nhân hóa</strong>:
+    <ul>
+      <li>Android: Cài đặt → Google → Quảng cáo → Opt out of Ads Personalization</li>
+      <li>iOS: Cài đặt → Privacy → Apple Advertising → Turn off Personalized Ads</li>
+      <li>iOS 14+: Ở lần đầu mở app, bạn sẽ được hỏi (App Tracking Transparency)</li>
+    </ul>
+  </li>
+  <li><strong>Khiếu nại</strong>: gửi email đến <a href="mailto:privacy@mysticfate.vn">privacy@mysticfate.vn</a> hoặc Bộ Thông Tin và Truyền Thông Việt Nam</li>
+</ul>
+
+<h2>6. Trẻ em dưới 13 tuổi (COPPA)</h2>
+<p>Ứng dụng này KHÔNG hướng đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập dữ liệu của trẻ em. Nếu bạn phát hiện con mình dưới 13 đã sử dụng app, vui lòng liên hệ chúng tôi để xóa dữ liệu.</p>
+
+<h2>7. Bảo mật</h2>
+<p>Chúng tôi sử dụng các biện pháp bảo mật kỹ thuật và tổ chức hợp lý:</p>
+<ul>
+  <li>Dữ liệu nhạy cảm (ngày sinh) được lưu trữ local encrypted</li>
+  <li>Giao tiếp với server qua HTTPS/TLS 1.3</li>
+  <li>Không lưu trữ mật khẩu (sử dụng OAuth nếu có)</li>
+</ul>
+
+<h2>8. Thay đổi chính sách</h2>
+<p>Chúng tôi có thể cập nhật chính sách này. Thay đổi lớn sẽ được thông báo qua app. Ngày "Cập nhật lần cuối" ở đầu tài liệu sẽ phản ánh thay đổi.</p>
+
+<h2>9. Liên hệ</h2>
+<ul>
+  <li>Email: <a href="mailto:privacy@mysticfate.vn">privacy@mysticfate.vn</a></li>
+  <li>Website: <a href="https://mysticfate.vn">mysticfate.vn</a></li>
+  <li>Hỗ trợ: <a href="mailto:support@mysticfate.vn">support@mysticfate.vn</a></li>
+</ul>
+
+<div class="footer">
+MysticFate là ứng dụng giải trí. Thông tin bói toán, tử vi chỉ mang tính tham khảo, không thay thế lời khuyên chuyên nghiệp về y tế, tài chính hay pháp lý.<br><br>
+© 2026 MysticFate. All rights reserved.
+</div>
+
+</div>
+</body>
+</html>
